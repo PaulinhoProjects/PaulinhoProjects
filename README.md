@@ -21,6 +21,12 @@ Sistema web para a gestão agronômica, operacional e financeira da lavoura, com
 
 `Python` `Flask` `PostgreSQL` `Jinja2` `ReportLab`
 
+### 💍 [Site de casamento](https://github.com/PaulinhoProjects/site-casamento)
+
+Convite com QR Code individual e confirmação de presença, lista de presentes com Pix e cartão via InfinitePay (cada pagamento é conferido na API), mural de recados, cartões em PDF e painel dos noivos. Tem instalador para servidor Windows com Cloudflare Tunnel.
+
+`Node.js` `SQLite` `JavaScript` `QR Code` `InfinitePay`
+
 ## 🛠️ Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
